@@ -3,8 +3,8 @@ name: Run Tado-Octopus Script
 on:
   workflow_dispatch:
   schedule:
-    # Runs weekly at 8am every Sunday UTC
-    - cron: '0 8 * * 0'
+    # Runs weekly at 8.25am every Sunday UTC
+    - cron: '25 8 * * 0'
 
 jobs:
   run_script:
