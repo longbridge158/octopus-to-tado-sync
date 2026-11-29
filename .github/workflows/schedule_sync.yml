@@ -2,9 +2,10 @@ name: Run Tado-Octopus Script
 
 on:
   workflow_dispatch:
-  schedule:
+  # schedule:
     # Runs weekly at 8.25am every Sunday UTC
-    - cron: '25 8 * * 0'
+    # - cron: '25 8 * * 0'
+    # This is now triggered from NAS
 
 jobs:
   run_script:
